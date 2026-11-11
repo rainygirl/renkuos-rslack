@@ -29,9 +29,9 @@ Haiku のマシンで:
 make install     # ~/config/non-packaged/apps/RSlack と Deskbar の項目
 ```
 
-## AI 利用の告知
+## AI の利用について
 
-R Slack の一部は AI コーディングツール(Anthropic の Claude)の支援を受けて開発しました。
+R Slack の一部は AI コーディングツール (Anthropic の Claude) の支援を受けて開発しました。
 すべてのコードは作者がレビューし、テストしています。
 
 ## ライセンス
