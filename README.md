@@ -21,6 +21,12 @@ you over to R Slack.
 On 32-bit x86 Slack takes a minute or two to load; the window shows a grey
 outline until it is ready.
 
+Or with one command, which picks the repository for the architecture by itself ([how it works](https://github.com/rainygirl/renkuos-rappmarket#install-with-one-command)):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/rainygirl/renkuos-rappmarket/main/install.sh | sh -s -- rslack
+```
+
 ## Install from source
 
 On the Haiku machine:

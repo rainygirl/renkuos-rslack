@@ -21,6 +21,12 @@ R Chromium も一緒に入ります。インストール後、Deskbar -> Applica
 32 ビット x86 では Slack の表示まで 1、2 分かかります。準備ができるまでウィンドウには
 灰色の枠だけが出ます。
 
+または 1 行のコマンドでも入れられます。アーキテクチャに合うリポジトリを自動で選びます ([説明](https://github.com/rainygirl/renkuos-rappmarket/blob/main/README.ja.md)):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/rainygirl/renkuos-rappmarket/main/install.sh | sh -s -- rslack
+```
+
 ## ソースからインストール
 
 Haiku のマシンで:

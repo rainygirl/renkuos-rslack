@@ -21,6 +21,12 @@ R Chromium도 함께 설치됩니다. 설치 후 Deskbar -> Applications에서 *
 32비트 x86에서는 Slack이 뜨기까지 1~2분 걸립니다. 준비될 때까지 창에 회색 틀만
 보입니다.
 
+또는 명령 한 줄로 설치할 수도 있습니다. 아키텍처에 맞는 저장소를 알아서 고릅니다([설명](https://github.com/rainygirl/renkuos-rappmarket/blob/main/README.ko.md)):
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/rainygirl/renkuos-rappmarket/main/install.sh | sh -s -- rslack
+```
+
 ## 소스에서 설치
 
 Haiku 기기에서:
