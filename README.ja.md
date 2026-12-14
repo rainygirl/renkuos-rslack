@@ -43,5 +43,4 @@ R Slack の一部は AI コーディングツール (Anthropic の Claude) の�
 ## ライセンス
 
 MIT。Slack とそのロゴは Slack Technologies, LLC の商標で、R Slack は Slack が作成・
-保証したものではありません。[NOTICE](assets/NOTICE) を参照してください。開発メモは
-[AGENTS.md](AGENTS.md) にあります。
+保証したものではありません。[NOTICE](assets/NOTICE) を参照してください。

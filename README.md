@@ -43,5 +43,4 @@ Parts of R Slack were developed with the assistance of AI coding tools
 ## License
 
 MIT. Slack and its logo are trademarks of Slack Technologies, LLC; R Slack is
-not made or endorsed by Slack, see [NOTICE](assets/NOTICE). Development notes
-are in [AGENTS.md](AGENTS.md).
+not made or endorsed by Slack, see [NOTICE](assets/NOTICE).

@@ -43,5 +43,4 @@ R Slack의 일부는 AI 코딩 도구(Anthropic Claude)의 도움을 받아 개�
 ## 라이선스
 
 MIT. Slack과 로고는 Slack Technologies, LLC의 상표이며, R Slack은 Slack이
-만들거나 보증한 앱이 아닙니다. [NOTICE](assets/NOTICE)를 참고하십시오. 개발
-기록은 [AGENTS.md](AGENTS.md)에 있습니다.
+만들거나 보증한 앱이 아닙니다. [NOTICE](assets/NOTICE)를 참고하십시오.
